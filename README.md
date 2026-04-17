@@ -1,17 +1,45 @@
-# first_flutter_app
+# Flutter Lab 2:
 
-A new Flutter project.
+Простое мобильное приложение на Flutter, демонстрирующее базовую структуру проекта, управление состоянием и работу с виджетами.
 
-## Getting Started
+## Автор
 
-This project is a starting point for a Flutter application.
+**[Андрей ДИМА]**  
+Группа: **[ИСП-232]**
 
-A few resources to get you started if this is your first Flutter project:
+## Стек и версии
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Flutter:** 3.x.x (Stable)
+- **Dart:** 3.x.x
+- **Платформа:** Web (Google Chrome)
+- **IDE:** Visual Studio Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Скриншот приложения
+
+Ниже представлен интерфейс работающего приложения в браузере Chrome.
+
+![Скриншот приложения Flutter Lab 2](img/screenshot.png)
+
+## Как запустить
+
+Чтобы запустить этот проект локально, выполните следующие шаги:
+
+## Запуск
+
+1.  Клонировать репозиторий:
+    ```bash
+    git clone [ссылка на ваш репозиторий]
+    
+### Инструкция по замене данных:
+
+1.  **Название приложения:** Замените `[Название вашего приложения...]` на то, что выводится на экране в вашем приложении (например, "Flutter Demo Home Page").
+2.  **Андрей ИСП-232:** Впишите свои ФИО и номер группы.
+3.  **Ссылка на репозиторий:** Вставьте URL вашего репозитория на GitHub в строку `git clone`.
+
+### Коммит изменений
+
+После того как вы сохраните файл, выполните в терминале (находясь в папке проекта) команды, которые вы указали в задании:
+
+```bash
+git add README.md
+git commit -m "added README description"
